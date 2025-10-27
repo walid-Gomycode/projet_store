@@ -1,0 +1,42 @@
+/* Section Héros */
+#hero {
+  background-image: url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1500&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+#hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+#hero p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+/* Produits */
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+}
+
+/* query media pour le coté responsive */
+@media screen and (max-width: 600px) {
+  body {
+    background-color: rgb(86, 194, 187);
+  }
+}
+@media (min-width: 601px) and (max-width: 800px) {
+  body {
+    background-color: rgb(194, 193, 191);
+  }
+}
